@@ -1,15 +1,51 @@
-# Phosquitos
+[![Phosquitos · MilNits · TeleCine y TeleBackup](assets/cabecera.png)](https://milnits.com/)
 
-Desarrollo aplicaciones para organizar y reproducir bibliotecas multimedia. En [MilNits](https://milnits.com/) comparto guías sobre televisores, monitores y consolas, y cuento cómo uso estos equipos en casa.
+# Hola, soy sunRise
+
+En [MilNits](https://milnits.com/) escribo sobre televisores, monitores y consolas. También desarrollo dos aplicaciones para organizar una biblioteca multimedia en el ordenador y disfrutarla desde el sofá.
+
+**Repositorios destacados** · [TeleCine Docs](https://github.com/Phosquitos/telecine-docs) · [Phosquitos Verify](https://github.com/Phosquitos/verify)
 
 ## TeleCine
 
-Organiza tus vídeos por títulos, consulta las fichas y continúa la reproducción desde el sofá con el mando del televisor.
+<p>
+  <img src="assets/android.png" height="25" alt="Android">
+  <img src="assets/android-tv.png" height="25" alt="Android TV">
+  <img src="assets/linux.png" height="25" alt="Linux">
+  <img src="assets/windows.png" height="25" alt="Windows">
+  <img src="assets/ipad.png" height="25" alt="iPad">
+  <img src="assets/meta-quest.png" height="25" alt="Meta Quest">
+</p>
 
-[Ver TeleCine en vídeo en MilNits](https://milnits.com/telecine.html) · [Documentación y privacidad](https://github.com/Phosquitos/telecine-docs)
+TeleCine reúne tus vídeos en una biblioteca con carátulas. Puedes buscar por título, abrir una ficha y continuar una reproducción con el mando del televisor. La biblioteca de muestra permite probar el reproductor sin vincular una cuenta.
+
+[![TeleCine para Linux con seis cortos de Blender en la biblioteca de muestra](assets/telecine.webp)](https://milnits.com/telecine.html#recorrido)
+
+[Ver el recorrido en vídeo](https://milnits.com/telecine.html#recorrido) · [Documentación y privacidad](https://github.com/Phosquitos/telecine-docs) · [Verificar un instalador](https://phosquitos.github.io/verify/)
 
 ## TeleBackup
 
-Gestiona tu biblioteca desde Windows o Linux, organiza las transferencias y reenvía archivos entre tus canales de Telegram.
+<p>
+  <img src="assets/en-preparacion.png" height="25" alt="En preparación">
+  <img src="assets/windows.png" height="25" alt="Windows">
+  <img src="assets/linux.png" height="25" alt="Linux">
+</p>
 
-[Comprobar un instalador de TeleBackup en Phosquitos Verify](https://phosquitos.github.io/verify/#TeleBackup)
+TeleBackup es un proyecto en preparación para catalogar vídeos propios o autorizados, organizar transferencias y guardar la configuración de una sesión. En la captura se ven diez fichas ficticias con fotografías de MilNits.
+
+[![TeleBackup en Linux con un catálogo de ejemplo y la ficha de unos altavoces](assets/telebackup.webp)](https://milnits.com/telebackup.html)
+
+[Conocer TeleBackup](https://milnits.com/telebackup.html) · [Novedades de las pruebas](https://milnits.com/telebackup.html#versiones) · [Preguntas frecuentes](https://milnits.com/telebackup.html#faq)
+
+<details>
+<summary>Créditos de los fotogramas de la demo de TeleCine</summary>
+
+- [Big Buck Bunny](https://www.bigbuckbunny.org/) y [Tears of Steel](https://mango.blender.org/) · Blender Foundation · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- [Sintel](https://www.sintel.org/) · Blender Foundation y Durian Open Movie Project · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+- [Elephants Dream](https://www.elephantsdream.org/) · Blender Foundation y Netherlands Media Art Institute, Orange Open Movie Team · [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/)
+- [Spring](https://cloud.blender.org/spring) · Andy Goralczyk y Blender Foundation · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Cosmos Laundromat · First Cycle](https://gooseberry.blender.org/) · Blender Foundation · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+
+Los fotogramas aparecen recortados al formato de las tarjetas de la biblioteca.
+
+</details>
