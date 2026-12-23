@@ -8,13 +8,15 @@ En [MilNits](https://milnits.com/) escribo sobre televisores, monitores y consol
 
 ## TeleCine
 
+Pulsa en tu plataforma para ver consejos de uso o de verificación del instalador.
+
 <p>
-  <img src="assets/android.png" height="25" alt="Android">
-  <img src="assets/android-tv.png" height="25" alt="Android TV">
-  <img src="assets/linux.png" height="25" alt="Linux">
-  <img src="assets/windows.png" height="25" alt="Windows">
-  <img src="assets/ipad.png" height="25" alt="iPad">
-  <img src="assets/meta-quest.png" height="25" alt="Meta Quest">
+  <a href="https://milnits.com/telecine.html#reproduccion"><img src="assets/android.png" height="25" alt="Android"></a>
+  <a href="https://milnits.com/telecine.html#android-tv"><img src="assets/android-tv.png" height="25" alt="Android TV"></a>
+  <a href="https://milnits.com/telecine.html#linux"><img src="assets/linux.png" height="25" alt="Linux"></a>
+  <a href="https://milnits.com/telecine.html#instalador"><img src="assets/windows.png" height="25" alt="Windows"></a>
+  <a href="https://milnits.com/telecine.html#instalador"><img src="assets/ipad.png" height="25" alt="iPad"></a>
+  <a href="https://milnits.com/telecine.html#meta-quest"><img src="assets/meta-quest.png" height="25" alt="Meta Quest"></a>
 </p>
 
 TeleCine reúne tus vídeos en una biblioteca con carátulas. Puedes buscar por título, abrir una ficha y continuar una reproducción con el mando del televisor. La biblioteca de muestra permite probar el reproductor sin vincular una cuenta.
@@ -25,10 +27,12 @@ TeleCine reúne tus vídeos en una biblioteca con carátulas. Puedes buscar por 
 
 ## TeleBackup
 
+Pulsa en Linux para ver cómo buscar grabaciones o en Windows para aprender a trasladar una sesión.
+
 <p>
-  <img src="assets/en-preparacion.png" height="25" alt="En preparación">
-  <img src="assets/windows.png" height="25" alt="Windows">
-  <img src="assets/linux.png" height="25" alt="Linux">
+  <a href="https://milnits.com/telebackup.html"><img src="assets/en-preparacion.png" height="25" alt="En preparación"></a>
+  <a href="https://milnits.com/telebackup.html#sesion"><img src="assets/windows.png" height="25" alt="Windows"></a>
+  <a href="https://milnits.com/telebackup.html#buscar"><img src="assets/linux.png" height="25" alt="Linux"></a>
 </p>
 
 TeleBackup es un proyecto en preparación para catalogar vídeos propios o autorizados, organizar transferencias y guardar la configuración de una sesión. En la captura se ven diez fichas ficticias con fotografías de MilNits.
