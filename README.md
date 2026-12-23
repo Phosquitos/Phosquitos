@@ -1,8 +1,6 @@
 [![Phosquitos · MilNits · TeleCine y TeleBackup](assets/cabecera.png)](https://milnits.com/)
 
-# Hola, soy sunRise
-
-En [MilNits](https://milnits.com/) escribo sobre televisores, monitores y consolas. También desarrollo dos aplicaciones para organizar una biblioteca multimedia en el ordenador y disfrutarla desde el sofá.
+[MilNits](https://milnits.com/) reúne guías y comparativas de televisores, monitores y consolas. **TeleCine** permite ver tu biblioteca de vídeos en el televisor y **TeleBackup** ayuda a organizar las grabaciones en el ordenador.
 
 **Repositorios destacados** · [TeleCine Docs](https://github.com/Phosquitos/telecine-docs) · [Phosquitos Verify](https://github.com/Phosquitos/verify)
 
