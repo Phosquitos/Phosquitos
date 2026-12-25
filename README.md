@@ -1,10 +1,10 @@
-[![Phosquitos · MilNits · TeleCine y TeleBackup](assets/cabecera.png)](https://milnits.com/)
+[![Phosquitos · MilNits · CineGram y TeleBackup](assets/cabecera.png)](https://milnits.com/)
 
-[MilNits](https://milnits.com/) reúne guías y comparativas de televisores, monitores y consolas. **TeleCine** permite ver tu biblioteca de vídeos en el televisor y **TeleBackup** ayuda a organizar las grabaciones en el ordenador.
+[MilNits](https://milnits.com/) reúne guías y comparativas de televisores, monitores y consolas. **CineGram** permite ver tu biblioteca de vídeos en el televisor y **TeleBackup** ayuda a organizar las grabaciones en el ordenador.
 
-**Repositorios destacados** · [TeleCine Docs](https://github.com/Phosquitos/telecine-docs) · [Phosquitos Verify](https://github.com/Phosquitos/verify)
+**Repositorios destacados** · [CineGram Docs](https://github.com/Phosquitos/telecine-docs) · [Phosquitos Verify](https://github.com/Phosquitos/verify)
 
-## TeleCine
+## CineGram
 
 Pulsa en tu plataforma para ver consejos de uso o de verificación del instalador.
 
@@ -17,9 +17,13 @@ Pulsa en tu plataforma para ver consejos de uso o de verificación del instalado
   <a href="https://milnits.com/telecine.html#meta-quest"><img src="assets/meta-quest.png" height="25" alt="Meta Quest"></a>
 </p>
 
-TeleCine reúne tus vídeos en una biblioteca con carátulas. Puedes buscar por título, abrir una ficha y continuar una reproducción con el mando del televisor. La biblioteca de muestra permite probar el reproductor sin vincular una cuenta.
+CineGram reúne tus vídeos en una biblioteca con carátulas. Puedes buscar por título, abrir una ficha y continuar una reproducción con el mando del televisor. La biblioteca de muestra permite probar el reproductor sin vincular una cuenta.
 
-[![TeleCine para Linux con seis cortos de Blender en la biblioteca de muestra](assets/telecine.webp)](https://milnits.com/telecine.html#recorrido)
+**CineGram es solo un reproductor.** No incluye, aloja ni vende películas, series, música o canales, y está en contra de la piratería. El contenido lo añade cada persona, que es responsable de tener permiso para verlo.
+
+Hasta diciembre de 2026 se llamaba TeleCine. Los instaladores de Linux, Windows, iPad y Quest 3D conservan ese nombre de momento.
+
+[![CineGram para Linux con seis cortos de Blender en la biblioteca de muestra](assets/telecine.webp)](https://milnits.com/telecine.html#recorrido)
 
 [Ver el recorrido en vídeo](https://milnits.com/telecine.html#recorrido) · [Documentación y privacidad](https://github.com/Phosquitos/telecine-docs) · [Verificar un instalador](https://phosquitos.github.io/verify/)
 
@@ -40,7 +44,7 @@ TeleBackup es un proyecto en preparación para catalogar vídeos propios o autor
 [Conocer TeleBackup](https://milnits.com/telebackup.html) · [Novedades de las pruebas](https://milnits.com/telebackup.html#versiones) · [Preguntas frecuentes](https://milnits.com/telebackup.html#faq)
 
 <details>
-<summary>Créditos de los fotogramas de la demo de TeleCine</summary>
+<summary>Créditos de los fotogramas de la demo de CineGram</summary>
 
 - [Big Buck Bunny](https://www.bigbuckbunny.org/) y [Tears of Steel](https://mango.blender.org/) · Blender Foundation · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 - [Sintel](https://www.sintel.org/) · Blender Foundation y Durian Open Movie Project · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
