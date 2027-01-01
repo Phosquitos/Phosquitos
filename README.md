@@ -1,14 +1,14 @@
 ![Phosquitos · CineGram, TeleBackup y MilNits](perfil-milnits-cinegram.png)
 
-## Proyectos
+[CineGram](#cinegram) · [TeleBackup](#telebackup) · [MilNits](https://milnits.com/) · [Verificar un instalador](https://phosquitos.github.io/verify/)
 
 <p align="center">
 <a href="https://github.com/Phosquitos/telecine-docs"><img width="32%" src="tarjetas/cinegram-logo.png" alt="CineGram · Vídeo y reproducción"></a>
-<a href="https://github.com/search?q=user%3APhosquitos+topic%3Atelebackup&type=repositories"><img width="32%" src="tarjetas/telebackup.svg" alt="TeleBackup · Catálogo y transferencias"></a>
+<a href="https://github.com/search?q=user%3APhosquitos+topic%3Atelebackup&type=repositories"><img width="32%" src="tarjetas/telebackup-logo.png" alt="TeleBackup · Catálogo y transferencias"></a>
 <a href="https://milnits.com/"><img width="32%" src="tarjetas/milnits-logo.png" alt="MilNits · Pantallas y consolas"></a>
 </p>
 
-**[Repositorios](https://github.com/Phosquitos?tab=repositories)** · [Descargas](https://github.com/search?q=user%3APhosquitos+topic%3Areleases&type=repositories) · [Verificar un instalador](https://phosquitos.github.io/verify/)
+**[Todos los repositorios](https://github.com/Phosquitos?tab=repositories)** · [Descargas para miembros](https://github.com/search?q=user%3APhosquitos+topic%3Areleases&type=repositories)
 
 <details>
 <summary>Más proyectos y herramientas</summary>
@@ -30,8 +30,6 @@ GitHub muestra los repositorios a los que tienes acceso.
 
 [MilNits](https://milnits.com/) reúne guías y comparativas de televisores, monitores y consolas. **CineGram** permite ver tu biblioteca de vídeos en el televisor y **TeleBackup** ayuda a organizar las grabaciones en el ordenador.
 
-**Repositorios destacados** · [CineGram Docs](https://github.com/Phosquitos/telecine-docs) · [Phosquitos Verify](https://github.com/Phosquitos/verify)
-
 ## CineGram
 
 Pulsa en tu plataforma para ver consejos de uso o de verificación del instalador.
@@ -49,7 +47,7 @@ CineGram reúne tus vídeos en una biblioteca con carátulas. Puedes buscar por 
 
 **CineGram es solo un reproductor.** No incluye, aloja ni vende películas, series, música o canales, y está en contra de la piratería. El contenido lo añade cada persona, que es responsable de tener permiso para verlo.
 
-Hasta diciembre de 2026 se llamaba TeleCine. Los instaladores de Linux, Windows, iPad y Quest 3D conservan ese nombre de momento.
+Algunas versiones anteriores de CineGram conservan su nombre original en el archivo de instalación.
 
 [![CineGram para Linux con seis cortos de Blender en la biblioteca de muestra](assets/telecine.webp)](https://milnits.com/telecine.html#recorrido)
 
@@ -60,16 +58,15 @@ Hasta diciembre de 2026 se llamaba TeleCine. Los instaladores de Linux, Windows,
 Pulsa en Linux para ver cómo buscar grabaciones o en Windows para aprender a trasladar una sesión.
 
 <p>
-  <a href="https://milnits.com/telebackup.html"><img src="assets/en-preparacion.png" height="25" alt="En preparación"></a>
   <a href="https://milnits.com/telebackup.html#sesion"><img src="assets/windows.png" height="25" alt="Windows"></a>
   <a href="https://milnits.com/telebackup.html#buscar"><img src="assets/linux.png" height="25" alt="Linux"></a>
 </p>
 
-TeleBackup es un proyecto en preparación para catalogar vídeos propios o autorizados, organizar transferencias y guardar la configuración de una sesión. En la captura se ven diez fichas ficticias con fotografías de MilNits.
+TeleBackup permite catalogar vídeos propios o autorizados, organizar transferencias y guardar la configuración de una sesión en Windows, Linux y Ubuntu. En la captura se ven diez fichas ficticias con fotografías de MilNits.
 
 [![TeleBackup en Linux con un catálogo de ejemplo y la ficha de unos altavoces](assets/telebackup.webp)](https://milnits.com/telebackup.html)
 
-[Conocer TeleBackup](https://milnits.com/telebackup.html) · [Novedades de las pruebas](https://milnits.com/telebackup.html#versiones) · [Preguntas frecuentes](https://milnits.com/telebackup.html#faq)
+[Conocer TeleBackup](https://milnits.com/telebackup.html) · [Novedades](https://milnits.com/telebackup.html#versiones) · [Preguntas frecuentes](https://milnits.com/telebackup.html#faq)
 
 <details>
 <summary>Créditos de los fotogramas de la demo de CineGram</summary>
