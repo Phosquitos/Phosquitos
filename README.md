@@ -1,4 +1,4 @@
-![Phosquitos · Proyectos](portada-cinegram.png)
+![Phosquitos · CineGram, TeleBackup y MilNits](perfil-milnits-cinegram.png)
 
 ## Proyectos
 
