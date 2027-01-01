@@ -1,5 +1,20 @@
 [![Phosquitos · MilNits · CineGram y TeleBackup](assets/cabecera.png)](https://milnits.com/)
 
+## Mapa de proyectos
+
+**[Ver los 19 repositorios](https://github.com/Phosquitos?tab=repositories)** · GitHub muestra los proyectos a los que tienes acceso.
+
+| Proyecto | Accesos |
+| --- | --- |
+| 🎬 **CineGram** | [Código y proyectos](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Acinegram) · [Documentación](https://github.com/Phosquitos/telecine-docs) |
+| 💻 **TeleBackup** | [Código y proyectos](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Atelebackup) · [Edición para Mac](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Amacos) |
+| 📦 **Distribución** | [Instaladores](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Areleases) · [Verificador](https://github.com/Phosquitos/verify) |
+| 🌐 **MilNits** | [Web en Astro](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Aastro) · [Versión HTML](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Ahtml) |
+| 🛠 **Utilidades** | [TV](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Awebos) · [SSH](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Assh) |
+| 🎮 **Juegos** | [Nexus Launcher](https://github.com/Phosquitos/nexus-launcher) · [Savage Wind y variantes](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Arecompilation) |
+| 🗄 **Copias de seguridad** | [Copias](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Abackup) · [Recuperación](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Adisaster-recovery) |
+| 📚 **Otros** | [Archivo histórico](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Aarchive) · [Perfil de GitHub](https://github.com/Phosquitos/Phosquitos) |
+
 [MilNits](https://milnits.com/) reúne guías y comparativas de televisores, monitores y consolas. **CineGram** permite ver tu biblioteca de vídeos en el televisor y **TeleBackup** ayuda a organizar las grabaciones en el ordenador.
 
 **Repositorios destacados** · [CineGram Docs](https://github.com/Phosquitos/telecine-docs) · [Phosquitos Verify](https://github.com/Phosquitos/verify)
