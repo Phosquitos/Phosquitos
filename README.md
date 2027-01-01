@@ -2,7 +2,7 @@
 
 ## Mapa de proyectos
 
-**[Ver los 19 repositorios](https://github.com/Phosquitos?tab=repositories)** · GitHub muestra los proyectos a los que tienes acceso.
+**[Ver los repositorios](https://github.com/Phosquitos?tab=repositories)** · GitHub muestra los proyectos a los que tienes acceso.
 
 | Proyecto | Accesos |
 | --- | --- |
@@ -10,7 +10,7 @@
 | 💻 **TeleBackup** | [Código y proyectos](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Atelebackup) · [Edición para Mac](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Amacos) |
 | 📦 **Distribución** | [Instaladores](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Areleases) · [Verificador](https://github.com/Phosquitos/verify) |
 | 🌐 **MilNits** | [Web en Astro](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Aastro) · [Versión HTML](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Ahtml) |
-| 🛠 **Utilidades** | [TV](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Awebos) · [SSH](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Assh) |
+| 🛠 **Utilidades** | [Control de TV LG desde Linux](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Awebos) |
 | 🎮 **Juegos** | [Nexus Launcher](https://github.com/Phosquitos/nexus-launcher) · [Savage Wind y variantes](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Arecompilation) |
 | 🗄 **Copias de seguridad** | [Copias](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Abackup) · [Recuperación](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Adisaster-recovery) |
 | 📚 **Otros** | [Archivo histórico](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Aarchive) · [Perfil de GitHub](https://github.com/Phosquitos/Phosquitos) |
