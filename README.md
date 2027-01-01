@@ -1,11 +1,11 @@
-![Phosquitos · Proyectos](cabecera-proyecto.svg)
+![Phosquitos · Proyectos](portada-cinegram.png)
 
 ## Proyectos
 
 <p align="center">
-<a href="https://github.com/Phosquitos/telecine-docs"><img width="32%" src="tarjetas/cinegram.svg" alt="CineGram · Vídeo y reproducción"></a>
+<a href="https://github.com/Phosquitos/telecine-docs"><img width="32%" src="tarjetas/cinegram-logo.png" alt="CineGram · Vídeo y reproducción"></a>
 <a href="https://github.com/search?q=user%3APhosquitos+topic%3Atelebackup&type=repositories"><img width="32%" src="tarjetas/telebackup.svg" alt="TeleBackup · Catálogo y transferencias"></a>
-<a href="https://milnits.com/"><img width="32%" src="tarjetas/milnits.svg" alt="MilNits · Pantallas y consolas"></a>
+<a href="https://milnits.com/"><img width="32%" src="tarjetas/milnits-logo.png" alt="MilNits · Pantallas y consolas"></a>
 </p>
 
 **[Repositorios](https://github.com/Phosquitos?tab=repositories)** · [Descargas](https://github.com/search?q=user%3APhosquitos+topic%3Areleases&type=repositories) · [Verificar un instalador](https://phosquitos.github.io/verify/)
