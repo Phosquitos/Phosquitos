@@ -1,8 +1,18 @@
-[![Phosquitos · MilNits · CineGram y TeleBackup](assets/cabecera.png)](https://milnits.com/)
+![Phosquitos · Proyectos](cabecera-proyecto.svg)
 
-## Mapa de proyectos
+## Proyectos
 
-**[Ver los repositorios](https://github.com/Phosquitos?tab=repositories)** · GitHub muestra los proyectos a los que tienes acceso.
+| CineGram | TeleBackup | MilNits |
+| --- | --- | --- |
+| Reproducción de vídeo | Catálogo y transferencias | Pantallas y consolas |
+| [Documentación](https://github.com/Phosquitos/telecine-docs) · [PS5](https://github.com/search?q=user%3APhosquitos+topic%3Aps5&type=repositories) | [Escritorio](https://github.com/search?q=user%3APhosquitos+topic%3Atelebackup+topic%3Adesktop&type=repositories) · [Mac](https://github.com/search?q=user%3APhosquitos+topic%3Amacos&type=repositories) | [Comparativas](https://milnits.com/) · [Web](https://github.com/search?q=user%3APhosquitos+topic%3Amilnits&type=repositories) |
+
+**[Repositorios](https://github.com/Phosquitos?tab=repositories)** · [Descargas](https://github.com/search?q=user%3APhosquitos+topic%3Areleases&type=repositories) · [Verificar un instalador](https://phosquitos.github.io/verify/)
+
+<details>
+<summary>Más proyectos y herramientas</summary>
+
+GitHub muestra los repositorios a los que tienes acceso.
 
 | Proyecto | Accesos |
 | --- | --- |
@@ -14,6 +24,8 @@
 | 🎮 **Juegos** | [Nexus Launcher](https://github.com/Phosquitos/nexus-launcher) · [Savage Wind y variantes](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Arecompilation) |
 | 🗄 **Copias de seguridad** | [Copias](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Abackup) · [Recuperación](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Adisaster-recovery) |
 | 📚 **Otros** | [Archivo histórico](https://github.com/search?type=repositories&q=user%3APhosquitos+fork%3Atrue+topic%3Aarchive) · [Perfil de GitHub](https://github.com/Phosquitos/Phosquitos) |
+
+</details>
 
 [MilNits](https://milnits.com/) reúne guías y comparativas de televisores, monitores y consolas. **CineGram** permite ver tu biblioteca de vídeos en el televisor y **TeleBackup** ayuda a organizar las grabaciones en el ordenador.
 
